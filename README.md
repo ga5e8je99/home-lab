@@ -50,26 +50,17 @@ The lab focuses on Windows Server administration, Active Directory, networking, 
 ## Project Structure
 
 ```
-Home-Lab/
-│
+home-lab/
 ├── README.md
-├── Documentation/
-│   └── Home-Lab-Documentation.pdf
-│
-├── Screenshots/
-│   ├── 01-Home-Lab-Virtual-Machines.png
-│   ├── 02-DC01-Network-Adapter-Settings.png
-│   ├── 03-PC01-Network-Adapter-Settings.png
-│   ├── 04-Active-Directory-Installation.png
-│   ├── 05-Domain-Configuration.png
-│   ├── 06-Domain-Join.png
-│   ├── 07-Group-Policy.png
-│   ├── 08-DCDIAG-Health-Check.png
-│   ├── 09-Client-Desktop-Wallpaper.png
-│   └── 10-Shared-Folder-Access.png
-│
-└── Future-Roadmap.pdf
+├── Windows_Server_Home_Lab_Documentation .pdf
+└── home-lab-screenshot/
+    ├── 01 Environment.png
+    ├── 02 DC01 Adapter1.png
+    ├── ...
+    └── 18 gpresult.png
 ```
+
+The full write-up is in `Windows_Server_Home_Lab_Documentation .pdf`. The `home-lab-screenshot` folder holds 18 numbered screenshots that follow the build from VM setup to Group Policy verification.
 
 ---
 
