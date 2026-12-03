@@ -36,6 +36,7 @@ The lab focuses on Windows Server administration, Active Directory, networking, 
 - Active Directory Installation
 - Domain Controller Configuration
 - Domain Creation (lab.local)
+- Organizational Units (IT, HR, Sales, Users)
 - User and Group Management
 - Windows Client Domain Join
 - DNS Configuration
@@ -116,7 +117,6 @@ The project includes detailed documentation covering:
 
 - DHCP Server
 - Advanced DNS
-- Organizational Units (OUs)
 - Advanced Group Policy
 - NTFS Permissions
 - PowerShell Automation
