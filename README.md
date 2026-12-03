@@ -53,6 +53,8 @@ The lab focuses on Windows Server administration, Active Directory, networking, 
 ```
 home-lab/
 ├── README.md
+├── scripts/   (DHCP, file server, backup PowerShell)
+├── docs/      (DHCP, file server, backup notes)
 ├── Windows_Server_Home_Lab_Documentation .pdf
 └── home-lab-screenshot/
     ├── 01 Environment.png
@@ -113,14 +115,24 @@ The project includes detailed documentation covering:
 
 ---
 
+## Part 2: DHCP, File Server and Backup (scripts and docs)
+
+| Topic | Script | Doc |
+|-------|--------|-----|
+| DHCP role, scope, options, reservations | `scripts/Setup-Dhcp.ps1`, `scripts/Add-DhcpReservation.ps1` | `docs/DHCP.md` |
+| Department shares with NTFS + SMB permissions by AD group | `scripts/Setup-FileServer.ps1` | `docs/FILE-SERVER.md` |
+| Share backup (robocopy), Windows Server Backup, scheduling | `scripts/Backup-Shares.ps1` | `docs/BACKUP.md` |
+
+**What was checked:** all four scripts parse without errors and pass PSScriptAnalyzer (PowerShell 7 on Linux). All support `-WhatIf`.
+
+**What was NOT checked:** the scripts have not been run on a Windows Server in this lab yet. The DHCP, SMB and ACL cmdlets only exist on Windows, so they could not be executed in the environment used to write them. IP addresses are examples, adjust them to your lab. There are no screenshots for this part yet.
+
+---
+
 ## Future Improvements
 
-- DHCP Server
 - Advanced DNS
 - Advanced Group Policy
-- NTFS Permissions
-- PowerShell Automation
-- Windows Server Backup
 - WSUS
 - WDS
 - Monitoring
